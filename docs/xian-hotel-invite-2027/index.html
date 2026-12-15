@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="INVITATION·和合共生，向新向远——西安高星酒店交流会邀请函，2027年1月7日，西安威斯汀大酒店。">
+<title>INVITATION | 和合共生 · 向新向远 · 西安高星酒店交流会</title>
+<style>
+  :root{
+    --ink:#050b16;
+    --ink-2:#0a1424;
+    --ice:#dbe6f7;
+    --ice-2:#f4f8ff;
+    --line:rgba(219,230,247,.18);
+    --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC",serif;
+    --latin:"Didot","Bodoni MT","Times New Roman",Georgia,serif;
+    --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--ink);
+    color:#fff;
+    font-family:var(--sans);
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .page{
+    position:relative;
+    max-width:520px;
+    margin:0 auto;
+    background:
+      radial-gradient(120% 50% at 50% 0%,#0b1a30 0%,#070f1d 55%,#050b16 100%),
+      var(--ink);
+    overflow:hidden;
+  }
+
+  /* ---------- 封面 ---------- */
+  .cover{
+    position:relative;
+    height:100svh;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    padding:calc(46px + env(safe-area-inset-top)) 26px calc(26px + env(safe-area-inset-bottom));
+  }
+  .cover-bg{
+    position:absolute;inset:0;
+    width:100%;height:100%;
+    object-fit:cover;
+    object-position:56% 46%;
+    z-index:0;
+  }
+  .cover-veil{
+    position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:
+      radial-gradient(78% 46% at 38% 22%,rgba(5,11,22,.62) 0%,rgba(5,11,22,.18) 58%,rgba(5,11,22,0) 80%),
+      linear-gradient(180deg,
+        rgba(5,11,22,.44) 0%,
+        rgba(5,11,22,.14) 22%,
+        rgba(5,11,22,.2) 46%,
+        rgba(5,11,22,.56) 72%,
+        #050b16 100%);
+  }
+  .cap{position:relative;z-index:2;width:100%}
+
+  .eyebrow{
+    margin:0 0 14px;
+    font-size:9.5px;
+    letter-spacing:.46em;text-indent:.46em;
+    color:rgba(219,230,247,.62);
+  }
+  .big{
+    margin:0;
+    font-family:var(--latin);
+    font-weight:400;
+    font-size:clamp(38px,11.6vw,54px);
+    line-height:1.04;
+    letter-spacing:.045em;
+    color:#fff;
+    text-shadow:0 2px 40px rgba(120,170,255,.28);
+  }
+  .orn{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    margin:20px auto 12px;width:186px;
+  }
+  .orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(219,230,247,.6),transparent)}
+  .orn em{font-style:normal;font-size:8px;color:rgba(219,230,247,.75);transform:rotate(0deg)}
+  .cn-title{
+    margin:0 0 12px;
+    font-family:var(--serif);
+    font-size:31px;
+    letter-spacing:.14em;text-indent:.14em;
+    font-weight:500;
+    color:#fff;
+  }
+  .theme{
+    margin:0;
+    font-family:var(--serif);
+    font-size:18px;
+    font-weight:400;
+    letter-spacing:.1em;text-indent:.1em;
+    color:rgba(255,255,255,.94);
+    text-shadow:0 1px 18px rgba(5,11,22,.75);
+  }
+
+  .mid{margin-top:30px}
+  .time-label{
+    margin:0 0 10px;
+    font-size:10px;
+    letter-spacing:.32em;text-indent:.32em;
+    color:rgba(219,230,247,.5);
+  }
+  .clock{
+    margin:0;
+    font-family:var(--latin);
+    font-size:30px;
+    letter-spacing:.08em;
+    color:#fff;
+    line-height:1.3;
+  }
+  .clock small{
+    display:block;
+    font-family:var(--sans);
+    font-size:10.5px;
+    letter-spacing:.34em;text-indent:.34em;
+    color:rgba(219,230,247,.55);
+    margin-top:2px;
+  }
+  .divider{
+    width:1px;height:46px;margin:10px auto;
+    background:linear-gradient(180deg,rgba(219,230,247,.5),rgba(219,230,247,.1));
+  }
+  .venue{
+    margin:14px 0 0;
+    font-size:12px;
+    letter-spacing:.1em;
+    color:rgba(219,230,247,.82);
+    line-height:1.9;
+  }
+  .venue span{display:block;color:rgba(219,230,247,.5);font-size:11px;letter-spacing:.06em}
+
+  .foot{position:relative;z-index:2;margin-top:auto;width:100%}
+  .script{
+    margin:0;
+    font-family:var(--latin);
+    font-style:italic;
+    font-size:23px;
+    letter-spacing:.02em;
+    color:#fff;
+    opacity:.9;
+  }
+  .script::after{
+    content:"";
+    display:block;
+    width:54px;height:1px;
+    margin:8px auto 0;
+    background:rgba(219,230,247,.35);
+  }
+  .pledge{
+    margin:14px 0 0;
+    font-size:12.5px;
+    line-height:2.1;
+    letter-spacing:.1em;
+    color:rgba(219,230,247,.8);
+  }
+  .en-note{
+    margin:14px auto 0;
+    max-width:290px;
+    font-size:7px;
+    line-height:1.9;
+    letter-spacing:.16em;
+    color:rgba(219,230,247,.38);
+    text-transform:uppercase;
+  }
+  .sq{
+    display:flex;align-items:center;justify-content:center;
+    width:44px;height:44px;
+    margin:22px auto 0;
+    background:#fff;
+    color:#0a1424;
+    text-decoration:none;
+    font-size:15px;
+    line-height:1;
+  }
+  .sq:active{opacity:.85}
+
+  /* ---------- 通用段落 ---------- */
+  main{position:relative;z-index:2}
+  .section{padding:60px 30px;position:relative}
+  .section + .section{border-top:1px solid rgba(219,230,247,.1)}
+  .label{
+    display:flex;align-items:center;gap:10px;
+    margin:0 0 16px;
+    font-size:10px;letter-spacing:.42em;text-indent:.42em;
+    color:rgba(219,230,247,.5);
+  }
+  .label::before{content:"";width:16px;height:1px;background:rgba(219,230,247,.4)}
+  h2{
+    margin:0 0 22px;
+    font-family:var(--serif);
+    font-size:23px;font-weight:500;line-height:1.55;
+    letter-spacing:.06em;
+    color:#fff;
+  }
+  p{margin:0 0 16px;font-size:14.5px;color:rgba(219,230,247,.74)}
+  .lead{color:rgba(219,230,247,.86)}
+  .sign{
+    margin-top:26px;text-align:right;
+    font-family:var(--serif);font-size:13px;letter-spacing:.1em;
+    color:rgba(219,230,247,.7);
+  }
+
+  .facts{list-style:none;margin:0;padding:0}
+  .facts li{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid rgba(219,230,247,.1)}
+  .facts li:last-child{border-bottom:0}
+  .facts span{
+    flex:0 0 52px;font-size:11px;letter-spacing:.24em;
+    color:rgba(219,230,247,.45);padding-top:4px;
+  }
+  .facts b{flex:1;font-weight:500;font-size:14.5px;line-height:1.75;color:#fff}
+  .facts small{
+    display:block;font-weight:400;font-size:12px;
+    color:rgba(219,230,247,.5);margin-top:4px;
+  }
+  .facts .nav-btns{flex:1;display:flex;gap:10px;flex-wrap:wrap}
+  .facts .nav-btns a{
+    display:inline-flex;align-items:center;
+    padding:9px 16px;font-size:12px;letter-spacing:.06em;
+    color:var(--ice);text-decoration:none;
+    border:1px solid rgba(219,230,247,.3);
+    background:rgba(255,255,255,.04);
+  }
+  .facts .nav-btns a:active{background:rgba(255,255,255,.12)}
+
+  .timeline{list-style:none;margin:0;padding:0;position:relative}
+  .timeline::before{
+    content:"";position:absolute;left:53px;top:10px;bottom:10px;width:1px;
+    background:linear-gradient(180deg,rgba(219,230,247,.3),rgba(219,230,247,.05));
+  }
+  .timeline li{display:flex;gap:22px;padding:13px 0;position:relative}
+  .timeline time{
+    flex:0 0 44px;font-family:var(--latin);font-size:14px;
+    color:rgba(219,230,247,.85);letter-spacing:.02em;
+  }
+  .timeline li::before{
+    content:"";position:absolute;left:50px;top:24px;
+    width:6px;height:6px;border-radius:50%;
+    background:#050b16;border:1px solid rgba(219,230,247,.55);
+    box-shadow:0 0 0 3px rgba(5,11,22,.9);
+  }
+  .timeline div{flex:1;padding-left:16px}
+  .timeline h3{margin:0;font-size:14.5px;font-weight:500;color:#fff;letter-spacing:.02em}
+  .timeline p{margin:4px 0 0;font-size:12px;line-height:1.7;color:rgba(219,230,247,.45)}
+  .note{margin-top:22px;font-size:11.5px;color:rgba(219,230,247,.35);letter-spacing:.06em}
+
+  .rsvp{padding-bottom:70px}
+  form{margin-top:8px}
+  .field{margin-bottom:16px}
+  .field label{
+    display:block;font-size:11px;letter-spacing:.18em;
+    color:rgba(219,230,247,.55);margin-bottom:8px;
+  }
+  .field label em{font-style:normal;color:rgba(219,230,247,.3);margin-left:4px}
+  .field input,.field select{
+    width:100%;padding:13px 14px;
+    font-size:14.5px;font-family:var(--sans);color:#fff;
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(219,230,247,.16);
+    border-radius:0;
+    outline:none;
+    transition:border-color .25s,background .25s;
+    appearance:none;
+  }
+  .field select{
+    background-image:linear-gradient(45deg,transparent 50%,rgba(219,230,247,.7) 50%),linear-gradient(135deg,rgba(219,230,247,.7) 50%,transparent 50%);
+    background-position:calc(100% - 18px) 21px,calc(100% - 13px) 21px;
+    background-size:5px 5px,5px 5px;
+    background-repeat:no-repeat;
+  }
+  .field input::placeholder{color:rgba(219,230,247,.25)}
+  .field input:focus,.field select:focus{
+    border-color:rgba(219,230,247,.5);
+    background:rgba(255,255,255,.07);
+  }
+  .field select option{background:#0a1424;color:#fff}
+  .submit{
+    width:100%;margin-top:10px;padding:16px;
+    font-size:14px;letter-spacing:.3em;text-indent:.3em;
+    font-family:var(--serif);
+    color:#08111f;
+    background:#eef4fd;
+    border:0;border-radius:0;
+    cursor:pointer;
+    transition:opacity .2s;
+  }
+  .submit:active{opacity:.82}
+  .hint{margin-top:14px;font-size:11.5px;line-height:1.8;color:rgba(219,230,247,.34);text-align:center}
+
+  .receipt{
+    margin-top:6px;padding:24px 22px;
+    border:1px solid rgba(219,230,247,.2);
+    background:rgba(255,255,255,.03);
+  }
+  .receipt h3{margin:0 0 6px;font-family:var(--serif);font-size:17px;color:#fff;letter-spacing:.1em}
+  .receipt .tip{font-size:12px;color:rgba(219,230,247,.5);margin:0 0 16px}
+  .receipt pre{
+    margin:0 0 16px;padding:16px;
+    font-family:var(--sans);font-size:13px;line-height:2;
+    color:rgba(255,255,255,.9);
+    background:rgba(5,11,22,.55);
+    border-left:1px solid rgba(219,230,247,.4);
+    white-space:pre-wrap;word-break:break-all;
+    user-select:text;-webkit-user-select:text;
+  }
+  .receipt button{
+    width:100%;padding:13px;
+    font-size:13.5px;letter-spacing:.16em;
+    color:var(--ice);
+    background:transparent;
+    border:1px solid rgba(219,230,247,.4);
+    cursor:pointer;font-family:var(--sans);
+  }
+  .receipt button:active{background:rgba(255,255,255,.08)}
+
+  footer{
+    position:relative;z-index:2;text-align:center;
+    padding:44px 30px calc(96px + env(safe-area-inset-bottom));
+    border-top:1px solid rgba(219,230,247,.1);
+  }
+  footer .mark{
+    font-family:var(--serif);font-size:14px;
+    letter-spacing:.3em;text-indent:.3em;
+    color:rgba(219,230,247,.6);margin:0 0 10px;
+  }
+  footer .sub{
+    font-size:10px;letter-spacing:.28em;text-indent:.28em;
+    color:rgba(219,230,247,.25);margin:0;
+  }
+
+  .cta-bar{
+    position:fixed;left:50%;transform:translateX(-50%) translateY(130%);
+    bottom:calc(16px + env(safe-area-inset-bottom));
+    width:min(460px,calc(100% - 32px));z-index:20;
+    transition:transform .45s cubic-bezier(.2,.7,.2,1);
+  }
+  .cta-bar.show{transform:translateX(-50%) translateY(0)}
+  .cta-bar a{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:15px 22px;text-decoration:none;color:#08111f;
+    background:#eef4fd;
+    box-shadow:0 14px 34px rgba(0,0,0,.5);
+    font-size:13.5px;letter-spacing:.16em;font-family:var(--serif);
+  }
+  .cta-bar a span{font-size:11px;letter-spacing:.08em;color:rgba(8,17,31,.6)}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .cover .cap > *{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .cap .eyebrow{animation-delay:.1s}
+  .cap .big{animation-delay:.22s}
+  .cap .orn{animation-delay:.34s}
+  .cap .cn-title{animation-delay:.44s}
+  .cap .theme{animation-delay:.54s}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- 封面 -->
+  <header class="cover">
+    <img class="cover-bg" src="assets/bg-abstract.jpg" alt="" aria-hidden="true">
+    <div class="cover-veil" aria-hidden="true"></div>
+
+    <div class="cap">
+      <p class="eyebrow">INVITATION LETTER</p>
+      <h1 class="big">INVITATION</h1>
+      <div class="orn"><i></i><em>◆</em><i></i></div>
+      <p class="cn-title">「邀请函」</p>
+      <p class="theme">&lt; 和合共生 · 向新向远 &gt;</p>
+
+      <div class="mid">
+        <p class="time-label">TIME&nbsp;&nbsp;2027.01.07</p>
+        <p class="clock">13:30<small>签 到</small></p>
+        <div class="divider"></div>
+        <p class="clock">14:00<small>开 始</small></p>
+        <p class="venue">地点：西安威斯汀大酒店
+          <span>大雁塔 · 大唐不夜城店 ｜ 慈恩路 66 号</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="foot">
+      <p class="script">Xi'an 2027</p>
+      <p class="pledge">请来赴一场邀约<br>在流动的光影中，共绘来年的蓝图</p>
+      <p class="en-note">We are delighted to invite you to the 2027 Xi'an high-end hotel exchange — where the industry meets the next.</p>
+      <a class="sq" href="#invite" aria-label="下滑查看">↓</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section reveal" id="invite">
+      <p class="label">邀请函</p>
+      <h2>长安一城，聚万千气象</h2>
+      <p class="lead">过去一年，西安高星酒店在变局中寻找新的增长曲线：客源结构在变，产品逻辑在变，与平台的协作方式也在变。</p>
+      <p>我们诚挚邀请您出席「和合共生，向新向远」西安高星酒店交流会。与同行者一起复盘市场、拆解产品力、共识来年的方向与节奏——把各自的答案，变成彼此的底气。</p>
+      <p>长安一城，灯火如旧。期待与您相见。</p>
+      <p class="sign">西安高星酒店交流会 · 组委会</p>
+    </section>
+
+    <section class="section reveal">
+      <p class="label">会议信息</p>
+      <h2>时间与地点</h2>
+      <ul class="facts">
+        <li>
+          <span>时间</span>
+          <b>2027年1月7日 · 周四<br>13:30 签到 · 14:00 开始</b>
+        </li>
+        <li>
+          <span>地点</span>
+          <b>西安威斯汀大酒店<small>大雁塔 · 大唐不夜城店 ｜ 雁塔区慈恩路 66 号</small></b>
+        </li>
+        <li>
+          <span>交通</span>
+          <b>地铁 3 / 4 号线「大雁塔」站<small>距大雁塔约 200 米，酒店可免费停车</small></b>
+        </li>
+        <li class="nav">
+          <span>导航</span>
+          <div class="nav-btns">
+            <a href="https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E5%A8%81%E6%96%AF%E6%B1%80%E5%A4%A7%E9%85%92%E5%BA%97&amp;city=%E8%A5%BF%E5%AE%89" target="_blank" rel="noopener">高德地图</a>
+            <a href="https://map.baidu.com/search/%E8%A5%BF%E5%AE%89%E5%A8%81%E6%96%AF%E6%B1%80%E5%A4%A7%E9%85%92%E5%BA%97" target="_blank" rel="noopener">百度地图</a>
+          </div>
+        </li>
+        <li>
+          <span>形式</span>
+          <b>闭门交流 · 定向邀约</b>
+        </li>
+        <li>
+          <span>着装</span>
+          <b>商务正装</b>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section reveal">
+      <p class="label">拟定议程</p>
+      <h2>一场关于「新」的对话</h2>
+      <ol class="timeline">
+        <li><time>13:30</time><div><h3>签到 · 迎宾茶歇</h3><p>领取与会资料，自由寒暄</p></div></li>
+        <li><time>14:00</time><div><h3>开场致辞</h3><p>主办方致辞与年度回顾</p></div></li>
+        <li><time>14:20</time><div><h3>主题分享｜和合共生</h3><p>西安高星酒店的市场格局与增长机会</p></div></li>
+        <li><time>15:00</time><div><h3>数据发布｜客源与消费趋势</h3><p>客源结构、价格带与产品偏好的最新洞察</p></div></li>
+        <li><time>15:40</time><div><h3>茶歇 · 自由交流</h3><p>同城同行面对面</p></div></li>
+        <li><time>16:00</time><div><h3>圆桌对话｜向新向远</h3><p>产品力、渠道与增长：来自一线的实践与分歧</p></div></li>
+        <li><time>17:00</time><div><h3>互动 · 共识发布</h3><p>年度协作事项与行动共识</p></div></li>
+        <li><time>17:30</time><div><h3>交流会结束</h3><p>合影留念</p></div></li>
+      </ol>
+      <p class="note">议程持续更新，最终以现场安排为准。</p>
+    </section>
+
+    <section class="section rsvp reveal" id="rsvp">
+      <p class="label">出席回执</p>
+      <h2>期待与您在长安相见</h2>
+
+      <form id="rsvpForm" novalidate>
+        <div class="field">
+          <label for="name">姓名<em>*</em></label>
+          <input id="name" name="name" type="text" placeholder="请输入姓名" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="hotel">酒店 / 单位<em>*</em></label>
+          <input id="hotel" name="hotel" type="text" placeholder="请输入酒店或单位名称" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="title">职务</label>
+          <input id="title" name="title" type="text" placeholder="选填，如 总经理 / 市场总监">
+        </div>
+        <div class="field">
+          <label for="phone">手机号<em>*</em></label>
+          <input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="用于会务联络" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="attend">出席意向</label>
+          <select id="attend" name="attend">
+            <option value="确认出席">确认出席</option>
+            <option value="暂需再确认">暂需再确认</option>
+            <option value="无法出席，愿接收会议材料">无法出席，愿接收会议材料</option>
+          </select>
+        </div>
+        <button class="submit" type="submit">生成出席回执</button>
+        <p class="hint">生成后请复制回执内容，发送给与您对接的携程同事完成报名。</p>
+      </form>
+
+      <div class="receipt" id="receipt" hidden>
+        <h3>回执已生成</h3>
+        <p class="tip">请复制下方内容，发送给与您对接的携程同事。</p>
+        <pre id="receiptText"></pre>
+        <button type="button" id="copyBtn">复制回执</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="mark">西安高星酒店交流会</p>
+    <p class="sub">HEHE GONGSHENG · XIANGXIN XIANGYUAN · 2027</p>
+  </footer>
+
+  <div class="cta-bar" id="ctaBar">
+    <a href="#rsvp">确认出席 <span>2027.01.07 西安</span></a>
+  </div>
+</div>
+
+<script>
+(function () {
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  var bar = document.getElementById('ctaBar');
+  var rsvp = document.getElementById('rsvp');
+  var cover = document.querySelector('.cover');
+  function onScroll() {
+    var y = window.scrollY || document.documentElement.scrollTop;
+    var past = y > cover.offsetHeight * 0.7;
+    var rect = rsvp.getBoundingClientRect();
+    var atForm = rect.top < window.innerHeight * 0.65;
+    bar.classList.toggle('show', past && !atForm);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  var form = document.getElementById('rsvpForm');
+  var box = document.getElementById('receipt');
+  var out = document.getElementById('receiptText');
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var name = document.getElementById('name');
+    var hotel = document.getElementById('hotel');
+    var phone = document.getElementById('phone');
+    var title = document.getElementById('title').value.trim();
+    var attend = document.getElementById('attend').value;
+
+    if (!name.value.trim()) { name.focus(); name.style.borderColor = 'rgba(226,120,110,.8)'; return; }
+    if (!hotel.value.trim()) { hotel.focus(); hotel.style.borderColor = 'rgba(226,120,110,.8)'; return; }
+    if (!/^1[3-9]\d{9}$/.test(phone.value.trim())) {
+      phone.focus(); phone.style.borderColor = 'rgba(226,120,110,.8)'; return;
+    }
+
+    var lines = [
+      '西安高星酒店交流会 · 出席回执',
+      '活动：和合共生，向新向远',
+      '时间：2027年1月7日（周四）13:30',
+      '地点：西安威斯汀大酒店（大雁塔大唐不夜城店）',
+      '',
+      '姓名：' + name.value.trim(),
+      '酒店 / 单位：' + hotel.value.trim()
+    ];
+    if (title) lines.push('职务：' + title);
+    lines.push('手机：' + phone.value.trim());
+    lines.push('出席意向：' + attend);
+
+    out.textContent = lines.join('\n');
+    form.hidden = true;
+    box.hidden = false;
+    box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  ['name', 'hotel', 'phone'].forEach(function (id) {
+    var el = document.getElementById(id);
+    el.addEventListener('input', function () { el.style.borderColor = ''; });
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function () {
+    var text = out.textContent;
+    function done(ok) {
+      copyBtn.textContent = ok ? '已复制 ✓' : '请长按上方文字手动复制';
+      setTimeout(function () { copyBtn.textContent = '复制回执'; }, 2600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback() {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        done(ok);
+      } catch (e) { done(false); }
+    }
+  });
+})();
+</script>
+</body>
+</html>
